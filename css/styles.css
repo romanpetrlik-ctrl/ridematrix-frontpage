@@ -59,9 +59,9 @@ body {
 .blocks {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 3rem;
+  gap: 100px;
   max-width: 1200px;
-  margin: 3rem auto;
+  margin: 100px auto;
   padding: 0 2rem;
 }
 
