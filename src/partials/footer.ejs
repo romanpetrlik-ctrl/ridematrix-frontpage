@@ -1,5 +1,12 @@
-<footer class="site-footer" id="contact">
-  <h2><%= site.contact.title %></h2>
-  <p><a href="mailto:<%= site.contact.email %>"><%= site.contact.email %></a></p>
-  <p>&copy; <%= new Date().getFullYear() %> <%= site.name %></p>
+<footer class="site-footer">
+  <div class="container">
+    <p class="site-footer__copyright">&copy; <%= new Date().getFullYear() %><% if (footer.operatorName) { %> <%= footer.operatorName %><% } %></p>
+    <% if (footer.contactEmail || footer.contactPhone || footer.websiteUrl) { %>
+      <p class="site-footer__contact">
+        <% if (footer.contactEmail) { %><a href="mailto:<%= footer.contactEmail %>"><%= footer.contactEmail %></a><% } %>
+        <% if (footer.contactPhone) { %><span><%= footer.contactPhone %></span><% } %>
+        <% if (footer.websiteUrl) { %><a href="<%= footer.websiteUrl %>" rel="noopener"><%= footer.websiteUrl.replace(/^https:\/\//, "") %></a><% } %>
+      </p>
+    <% } %>
+  </div>
 </footer>
