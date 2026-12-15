@@ -7,13 +7,7 @@
   <%- include('../partials/header', { site: site }) %>
 
   <main>
-    <section class="hero" style="background-image: url('<%= site.hero.image %>')">
-      <div class="hero-content">
-        <h1><%= site.hero.title %></h1>
-        <p><%= site.hero.subtitle %></p>
-        <a class="cta" href="<%= site.hero.cta.href %>"><%= site.hero.cta.label %></a>
-      </div>
-    </section>
+    <section class="hero" style="background-image: url('<%= site.hero.image %>')"></section>
 
     <section class="about" id="about">
       <h2><%= site.about.title %></h2>
