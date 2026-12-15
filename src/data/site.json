@@ -22,6 +22,15 @@
     {
       "title": "Who is it for?",
       "text": "RideMatrix is designed for airport transfer operators, chauffeur services and private hire businesses that need a practical, easy-to-use platform. Whether you operate a single vehicle or manage a growing fleet, RideMatrix helps streamline bookings, customers, payments and daily operations."
+    },
+    {
+      "title": "Explore RideMatrix Yourself",
+      "wide": true,
+      "text": "Curious to see how RideMatrix works in practice?\n\nA fully-featured demonstration environment is available, allowing you to explore the platform's booking workflows, customer portal, CRM, payment management and operational modules before making any commitment.\n\nIf RideMatrix feels like the right fit for your business, you can request your own dedicated 3-month trial installation. Trial environments include all available modules and features, providing a real-world experience of the platform in day-to-day operation.\n\nFollowing the trial period, installations can be converted to a production licence for £600 per year, with a one-off £300 installation and configuration fee.\n\nEvery RideMatrix installation runs on its own dedicated VPS infrastructure, ensuring isolated environments, consistent performance and enhanced security. Daily backups are included as standard, with optional external backup schedules available to meet operational requirements.\n\nExperience the platform. Evaluate it in your own business. Then decide whether RideMatrix is right for you.",
+      "actions": [
+        { "label": "Explore Demo", "href": "#" },
+        { "label": "Request Trial", "href": "#" }
+      ]
     }
   ],
   "contact": {

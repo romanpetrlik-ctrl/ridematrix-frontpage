@@ -69,6 +69,32 @@ body {
   margin-top: 0;
 }
 
+.block-wide {
+  grid-column: 1 / -1;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid var(--color-accent);
+  border-radius: 6px;
+  background: var(--color-accent);
+  color: #fff;
+  text-decoration: none;
+}
+
+.actions .button + .button {
+  background: transparent;
+  color: var(--color-accent);
+}
+
 @media (max-width: 800px) {
   .blocks { grid-template-columns: 1fr; }
 }

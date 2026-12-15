@@ -9,9 +9,18 @@
 
     <section class="blocks">
       <% site.blocks.forEach(function (block) { %>
-      <article class="block">
+      <article class="block<%= block.wide ? ' block-wide' : '' %>">
         <h2><%= block.title %></h2>
-        <p><%= block.text %></p>
+        <% block.text.split('\n\n').forEach(function (paragraph) { %>
+        <p><%= paragraph %></p>
+        <% }); %>
+        <% if (block.actions) { %>
+        <div class="actions">
+          <% block.actions.forEach(function (action) { %>
+          <a class="button" href="<%= action.href %>"><%= action.label %></a>
+          <% }); %>
+        </div>
+        <% } %>
       </article>
       <% }); %>
     </section>
