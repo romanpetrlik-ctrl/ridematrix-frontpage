@@ -33,8 +33,10 @@
       ]
     }
   ],
-  "contact": {
-    "title": "Contact",
-    "email": "info@ridematrix.uk"
+  "footer": {
+    "operatorName": "RideMatrix",
+    "contactEmail": "info@ridematrix.uk",
+    "contactPhone": "",
+    "websiteUrl": "https://ridematrix.uk"
   }
 }
