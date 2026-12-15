@@ -4,7 +4,7 @@
   "description": "RideMatrix – official landing page.",
   "url": "https://ridematrix.uk/",
   "hero": {
-    "image": "assets/img/hero-banner-1200.jpg",
+    "image": "assets/logo/rm-hero-banner.jpeg",
     "title": "RideMatrix",
     "subtitle": "Smarter rides start here",
     "cta": { "label": "Learn more", "href": "#about" }
