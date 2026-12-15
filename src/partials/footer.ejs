@@ -1,6 +1,6 @@
 <footer class="site-footer">
   <div class="container">
-    <p class="site-footer__copyright">&copy; <%= new Date().getFullYear() %><% if (footer.operatorName) { %> <%= footer.operatorName %><% } %></p>
+    <p class="site-footer__copyright">&copy; <%= new Date().getFullYear() %><% if (footer.operatorName) { %> <%= footer.operatorName %><% } %><% if (footer.author) { %> · Created by <%= footer.author %><% } %></p>
     <% if (footer.contactEmail || footer.contactPhone || footer.websiteUrl) { %>
       <p class="site-footer__contact">
         <% if (footer.contactEmail) { %><a href="mailto:<%= footer.contactEmail %>"><%= footer.contactEmail %></a><% } %>
