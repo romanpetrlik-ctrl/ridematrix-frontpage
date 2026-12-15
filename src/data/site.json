@@ -1,25 +1,25 @@
 {
   "name": "RideMatrix",
-  "tagline": "Chytřejší jízda začíná tady",
-  "description": "RideMatrix – úvodní stránka systému.",
-  "url": "https://www.example.com/",
+  "tagline": "Smarter rides start here",
+  "description": "RideMatrix – official landing page.",
+  "url": "https://ridematrix.uk/",
   "hero": {
     "image": "assets/img/hero-banner-1200.jpg",
     "title": "RideMatrix",
-    "subtitle": "Chytřejší jízda začíná tady",
-    "cta": { "label": "Zjistit více", "href": "#o-nas" }
+    "subtitle": "Smarter rides start here",
+    "cta": { "label": "Learn more", "href": "#about" }
   },
   "nav": [
-    { "label": "Domů", "href": "index.html" },
-    { "label": "O nás", "href": "#o-nas" },
-    { "label": "Kontakt", "href": "#kontakt" }
+    { "label": "Home", "href": "index.html" },
+    { "label": "About", "href": "#about" },
+    { "label": "Contact", "href": "#contact" }
   ],
   "about": {
-    "title": "O nás",
-    "text": "Text o systému RideMatrix doplníme později."
+    "title": "About us",
+    "text": "RideMatrix system description coming soon."
   },
   "contact": {
-    "title": "Kontakt",
-    "email": "info@example.com"
+    "title": "Contact",
+    "email": "info@ridematrix.uk"
   }
 }
