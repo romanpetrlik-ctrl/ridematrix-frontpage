@@ -6,6 +6,15 @@
 <body>
   <main>
     <section class="hero" style="background-image: url('<%= site.hero.image %>')"></section>
+
+    <section class="blocks">
+      <% site.blocks.forEach(function (block) { %>
+      <article class="block">
+        <h2><%= block.title %></h2>
+        <p><%= block.text %></p>
+      </article>
+      <% }); %>
+    </section>
   </main>
 </body>
 </html>

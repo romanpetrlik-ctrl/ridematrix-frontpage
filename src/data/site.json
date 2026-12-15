@@ -14,10 +14,16 @@
     { "label": "About", "href": "#about" },
     { "label": "Contact", "href": "#contact" }
   ],
-  "about": {
-    "title": "About us",
-    "text": "RideMatrix system description coming soon."
-  },
+  "blocks": [
+    {
+      "title": "What is RideMatrix?",
+      "text": "RideMatrix is a modern airport transfer operations platform that combines booking management, CRM, customer accounts, payments and operational workflows in one integrated system. Designed around real-world transport operations, it helps operators reduce administration and focus on delivering exceptional service."
+    },
+    {
+      "title": "Who is it for?",
+      "text": "RideMatrix is designed for airport transfer operators, chauffeur services and private hire businesses that need a practical, easy-to-use platform. Whether you operate a single vehicle or manage a growing fleet, RideMatrix helps streamline bookings, customers, payments and daily operations."
+    }
+  ],
   "contact": {
     "title": "Contact",
     "email": "info@ridematrix.uk"
