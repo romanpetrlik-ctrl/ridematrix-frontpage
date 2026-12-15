@@ -24,19 +24,19 @@ Výstup je v `dist/`. Pro náhled lze použít např. `npx serve dist`.
 
 ## Nasazení
 
-Při pushi na `main` GitHub Action (`.github/workflows/deploy.yml`) spustí build a přes rsync nahraje `dist/` na VPS.
+Web běží na VPS jako Docker kontejner `ridematrix-frontpage` (nginx servíruje `dist/`). Image se buildí z `Dockerfile`. Doména se připojuje přes Nginx Proxy Manager (`ridematrix-npm`).
 
-Potřebné GitHub Secrets (Settings → Secrets and variables → Actions):
+Aktualizace na VPS:
 
-| Secret | Význam |
-| --- | --- |
-| `VPS_HOST` | adresa VPS |
-| `VPS_USER` | uživatel pro SSH |
-| `VPS_PORT` | port SSH (volitelné, výchozí 22) |
-| `VPS_PATH` | cílová složka, ze které nginx servíruje web (např. `/var/www/ridematrix`) |
-| `VPS_SSH_KEY` | privátní SSH klíč (pouze deploy účet) |
+```bash
+cd /opt/ridematrix-frontpage && git pull
+docker build -t ridematrix-frontpage:local .
+docker rm -f ridematrix-frontpage 2>/dev/null
+docker run -d --name ridematrix-frontpage --restart unless-stopped \
+  --network ridematrix-net ridematrix-frontpage:local
+```
 
-Pozor: rsync používá `--delete`, takže soubory v `VPS_PATH`, které nejsou v `dist/`, budou smazány. Do `VPS_PATH` proto neukládejte nic dalšího.
+Kontejner není vystaven na hostitele. NPM ho zpřístupní přes síť `ridematrix-net` (forward host `ridematrix-frontpage`, port 80).
 
 ## Očekávané soubory v assets/
 
