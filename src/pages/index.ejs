@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body>
+  <%- include('../partials/header', { site: site }) %>
+
+  <main>
+    <section class="hero" style="background-image: url('<%= site.hero.image %>')">
+      <div class="hero-content">
+        <h1><%= site.hero.title %></h1>
+        <p><%= site.hero.subtitle %></p>
+        <a class="cta" href="<%= site.hero.cta.href %>"><%= site.hero.cta.label %></a>
+      </div>
+    </section>
+
+    <section class="about" id="o-nas">
+      <h2><%= site.about.title %></h2>
+      <p><%= site.about.text %></p>
+    </section>
+  </main>
+
+  <%- include('../partials/footer', { site: site }) %>
+</body>
+</html>

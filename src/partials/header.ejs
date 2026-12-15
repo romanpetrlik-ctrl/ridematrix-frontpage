@@ -1,0 +1,12 @@
+<header class="site-header">
+  <a class="logo" href="index.html">
+    <img src="assets/logo/ridematrix-logo.svg" alt="<%= site.name %>" height="40">
+  </a>
+  <nav>
+    <ul>
+      <% site.nav.forEach(function (item) { %>
+      <li><a href="<%= item.href %>"><%= item.label %></a></li>
+      <% }); %>
+    </ul>
+  </nav>
+</header>

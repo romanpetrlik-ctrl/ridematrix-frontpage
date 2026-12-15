@@ -1,0 +1,12 @@
+{
+  "name": "ridematrix-frontpage",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Statická úvodní stránka RideMatrix generovaná z EJS šablon",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10"
+  }
+}
