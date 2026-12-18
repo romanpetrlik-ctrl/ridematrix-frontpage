@@ -26,4 +26,9 @@ for (const dir of staticDirs) {
   }
 }
 
+const publicDir = path.join(root, 'public');
+if (fs.existsSync(publicDir)) {
+  fs.cpSync(publicDir, outDir, { recursive: true });
+}
+
 console.log(`Build hotov: ${outDir}`);
